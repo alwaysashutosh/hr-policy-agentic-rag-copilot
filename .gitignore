@@ -149,6 +149,11 @@ activemq-data/
 
 # Environments
 .env
+.vscode/
+data/*.db
+data/*.db-*
+uploads/*
+!uploads/.gitkeep
 .envrc
 .venv
 env/
